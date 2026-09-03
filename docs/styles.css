@@ -54,6 +54,14 @@ footer {
   text-align: center;
 }
 
+a {
+    color: #6d88ff;
+}
+
+a:active {
+    color: #ff8f8f;
+}
+
 #Home {background-color: darkgreen;}
 #Resume {background-color: darkblue;}
 #Projects {background-color: darkred;}
