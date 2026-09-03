@@ -44,7 +44,13 @@ body, html {
     margin: 20px auto;
     object-fit: cover;
     border-radius: 50%;
+}
 
+footer {
+  position: fixed;
+  bottom: 0;
+  background: white;
+  width: 100%;
 }
 
 #Home {background-color: darkgreen;}
